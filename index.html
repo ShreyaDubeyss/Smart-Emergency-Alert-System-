@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Emergency Alert</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Emergency Alert System</h1>
+
+    <div class="form">
+      <input type="text" id="momNumber" placeholder="Mother's Phone Number" maxlength="10" />
+      <span id="momError" class="error"></span>
+
+      <input type="text" id="policeNumber" placeholder="Police Phone Number" maxlength="10" />
+      <span id="policeError" class="error"></span>
+
+      <button id="saveContacts">Save Contacts</button>
+      <p id="status" class="status-msg"></p>
+    </div>
+
+    <hr>
+
+    <button id="sosBtn" class="sos">🚨 Tap Here in Emergency</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
